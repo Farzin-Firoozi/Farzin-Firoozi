@@ -46,7 +46,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,nestjs,postgres,docker,swift&theme=dark">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,nestjs,postgres,docker,swift&theme=light" alt="React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, Docker, Swift">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" alt="React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, Docker, Swift">
   </picture>
 </p>

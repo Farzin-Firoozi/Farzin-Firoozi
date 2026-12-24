@@ -1,7 +1,7 @@
 <h1 align="center">Farzin Firoozi</h1>
 
 <p align="center">
-  <b>Senior Frontend Engineer</b><br>
+  <b>Senior Software Engineer</b><br>
   Computer is an Art, I'm an Artist.<br>
   I build high-performance web &amp; mobile products at scale.
 </p>

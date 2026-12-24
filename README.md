@@ -46,7 +46,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img src="assets/stack-light.svg" alt="React, Next.js, TypeScript, React Query, Node.js, NestJS, Express, PostgreSQL, Prisma, Redis, MongoDB, Docker, Nginx, Swift, Claude">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+    <img src="assets/tech-light.svg" alt="React, Next.js, TypeScript, React Query, Node.js, NestJS, Express, PostgreSQL, Prisma, Redis, MongoDB, Docker, Nginx, Swift, Claude">
   </picture>
 </p>
